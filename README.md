@@ -58,7 +58,7 @@
 - **[n8n Automation: Email and TG Image Data Extraction](https://github.com/BenjiBenji20/n8n-Automation-Email-and-TG-Image-Data-Extraction) 🤖** — Designed and built two end-to-end automation pipelines using n8n, Google Workspace APIs, Telegram, and Google Gemini. Coming in with zero prior n8n experience, this was a solid crash course in workflow automation architecture.
 
 ### 🧑‍🔬 Research & Applied Study 💻
-- **[Agentic Hybrid RAG](https://github.com/NALIWANAGAN/AI-ENG-P6) 🗂️**: Can chunk 30 different file types, implement **multiple chunking strategies, Hybrid[BM25 & RRF) + reranking, adaptive retrieval and parallel tool calling**. Compatible to cloud or self hosted (on development).
+- **[Agentic Hybrid Multimodal RAG](https://github.com/NALIWANAGAN/AI-ENG-P6) 🗂️**: Can **chunk 30 different file types**, implement **multiple chunking strategies, transcribe image, Hybrid[BM25 & RRF) + reranking, adaptive retrieval and parallel tool calling**. Compatible to cloud or self hosted environments (on development).
 - **[Read-only Schema Auditor](https://github.com/NALIWANAGAN/AI-ENG-P2) 🛡️** - Agentic developer tool that inspects a software repository alongside its database schema to catch silent bugs and generate an audit report.
 - **[AI Invoice Extraction & Agentic SQL Pipeline](https://github.com/NALIWANAGAN/AI-ENG-P1) 🔎** - Invoice ingestion pipeline with NLP orchestration via MCP, enforce AST-level SQL validation for secure model to database transactions.
 
