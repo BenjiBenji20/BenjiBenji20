@@ -48,7 +48,7 @@
 - **[Oravista](https://oravista.vercel.app) 🦷** — A dental clinical application powered by machine learning to analyze and track tooth flaws.
 
 ### 🤖 AI & Software Engineering Projects 💻
-- **[Rem](https://github.com/StarGazer-SI/rem) 🏢**A harness specialized for daily office tasks. Runs locally, cloud-based or hybrid environment.
+- **[Rem](https://github.com/StarGazer-SI/rem) 🏢** — A harness specialized for daily office tasks. Runs locally, cloud-based or hybrid environment.
 - **[Benjineer: Personal Agentic Portfolio](https://github.com/BenjiBenji20/portfolio) 🗂️** — My personal portfolio and blog site with autonomous AI agent as technical writer.
 - **[Document Agent](https://github.com/BenjiBenji20/Document-Agent) 🤖** — Extract document text in parallel with the help of agents. Best for automating data encoding.
 - **[IntelliChat](https://github.com/BenjiBenji20/IntelliChat) 💬** — Make the development of RAG architecture easier. Good for developers, students, start ups and small businesses.
