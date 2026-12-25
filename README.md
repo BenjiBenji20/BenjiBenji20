@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Dynamic Waving Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:451a03,50:d97706,100:facc15&height=185&section=header&text=Hi,%20I'm%20Benji%&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Aspiring%20AI%20and%20Software%20Engineer%20•%20For%20Computer%20and%20Beyond&descAlignY=64&descAlign=50" width="100%" />
+  <img width="1400" height="349" alt="Add a heading" src="https://github.com/user-attachments/assets/ecc927ad-817b-47d1-836d-4fe62b3a9b47" />
 
   <p align="center">
     <a href="https://benjineer.vercel.app" target="_blank">
@@ -12,32 +12,6 @@
     <img src="https://img.shields.io/badge/Location-Philippines-475569?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
   </p>
 </div>
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<p align="center">
-  <!-- Languages & Frameworks -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <!-- Databases, CMS & Vector Search -->
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Qdrant-DC2626?style=for-the-badge&logo=target&logoColor=white" alt="Qdrant" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white" alt="Sanity" />
-  <!-- AI, Machine Learning & Agent Tooling -->
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge&logo=roboflow&logoColor=white" alt="Roboflow" />
-  <img src="https://img.shields.io/badge/Claude%20Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Antigravity-4F46E5?style=for-the-badge&logo=probot&logoColor=white" alt="Antigravity" />
-  <!-- Cloud & DevOps -->
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
 
 ---
 
