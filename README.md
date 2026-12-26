@@ -46,5 +46,5 @@
 ---
 
 <p align="center">
-  <i>Open to engineering discussions, backend/systems collaborations, and open-source projects.</i>
+  <i>Open to full-time/part-time opportunities, engineering discussions, backend and AI system collaborations, and open-source projects.</i>
 </p>
