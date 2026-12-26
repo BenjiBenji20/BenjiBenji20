@@ -29,9 +29,10 @@
 - **[Smart Traffic Monitoring System](https://github.com/BenjiBenji20/smart_traffic_monitoring_system) 👀** — Edge Computing Smart Traffic Monitoring System: computer vision for vehicle detection, data analytics for data driven decision-making and LLM for human readable and proactive traffic recommendations.
 
 ### 🧑‍🔬 Research & Applied Study 💻
-- **[Agentic Hybrid Multimodal RAG](https://github.com/NALIWANAGAN/AI-ENG-P6) 🗂️**: Can **chunk 30 different file types**, implement **multiple chunking strategies, transcribe image, Hybrid[BM25 & RRF] + reranking, adaptive retrieval and parallel tool calling**. Compatible to cloud or self hosted environments (on development).
-- **[Read-only Schema Auditor](https://github.com/NALIWANAGAN/AI-ENG-P2) 🛡️** - Agentic developer tool that inspects a software repository alongside its database schema to catch silent bugs and generate an audit report.
-- **[AI Invoice Extraction & Agentic SQL Pipeline](https://github.com/NALIWANAGAN/AI-ENG-P1) 🔎** - Invoice ingestion pipeline with NLP orchestration via MCP, enforce AST-level SQL validation for secure model to database transactions.
+- **[Live RAG](https://github.com/MsngLnk/live-rag) 🗂️**: Real-time milliseconds & incremental chunk-level re-embedding and deduplication.
+- **[Hybrid Multimodal RAG](https://github.com/MsngLnk/Multi-Modal-RAG) 🗂️**: Can **chunk 30 different file types**, implement **multiple chunking strategies, transcribe image, Hybrid[BM25 & RRF) + reranking, adaptive retrieval and parallel tool calling**. Compatible to cloud or self hosted environments (on development).
+- **[Read-Only Codebase & Schema Auditor](https://github.com/MsngLnk/Read-Only-Codebase-and-Schema-Auditor) 🔎**: A read-only codebase database schema auditor that uses parallel tool calling to read and analyse codebase and generate a report. Imposing a guardrails to track repeated actions, sandboxing, and redacting the model's environment and output.
+- **[Data Extractor](https://github.com/MsngLnk/Data-Extractor-MCP) 📕**: A self-correcting data extraction service that converts PDF invoices into validated PostgreSQL entries, using an LLM that acts through a sandboxed MCP server. Every generated query passes a deterministic sqlglot guardrail and a least-privilege database role, and failed queries are returned to the model with the database error so it can fix them.
 
 ### 💻 Automation Projects
 - **[Mac Mail to Window](https://github.com/BenjiBenji20/mac_mail_to_wind) ✉️** — Native mac mail nested .mbox file convert to windows compatible.
